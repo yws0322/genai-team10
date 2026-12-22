@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" role="img" aria-label="Academic Minimal video example">
+  <rect width="440" height="248" fill="#f6f8fc"/><rect x="18" y="18" width="404" height="212" rx="16" fill="#fff" stroke="#d7e2f4"/>
+  <rect x="38" y="37" width="62" height="5" rx="2" fill="#355db5"/><text x="38" y="69" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#182643">How the method works</text>
+  <text x="38" y="91" font-family="Arial,sans-serif" font-size="10" fill="#506281">A clear step-by-step explanation</text>
+  <rect x="39" y="125" width="96" height="61" rx="10" fill="#eaf1ff" stroke="#355db5"/><rect x="173" y="125" width="96" height="61" rx="10" fill="#eaf1ff" stroke="#355db5"/><rect x="307" y="125" width="96" height="61" rx="10" fill="#eaf1ff" stroke="#355db5"/>
+  <path d="M141 155h25m-8-7 8 7-8 7M275 155h25m-8-7 8 7-8 7" fill="none" stroke="#355db5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="87" y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#182643">Input</text><text x="221" y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#182643">Method</text><text x="355" y="161" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#182643">Outcome</text>
+  <rect x="38" y="209" width="364" height="3" rx="2" fill="#d7e2f4"/><rect x="38" y="209" width="149" height="3" rx="2" fill="#355db5"/>
+</svg>

@@ -45,6 +45,15 @@ The same paper, about 60 seconds each. Left: a teaser made by prompting Claude d
 | Adjoint Guidance Flow (AGF) | During the user study | [▶️ Video](assets/results/agf/claude-baseline.mp4) | [▶️ Video](assets/results/agf/papermotion.mp4) |
 | LEGO-OPD | During the user study | [▶️ Video](assets/results/lego-opd/claude-baseline.mp4) | [▶️ Video](assets/results/lego-opd/papermotion.mp4) |
 
+## Additional PaperMotion exports
+
+- [DDIM](assets/results/ddim/papermotion.mp4) includes an animated method overview and a walkthrough of Equation (12).
+- [Tiny Recursive Model](assets/results/trm/papermotion.mp4) uses the generated storyboard with default figure motion after figure choreography failed validation.
+
+## Run PaperMotion locally
+
+See the [setup instructions](papermotion/README.md) for the survey app source, local demo, and optional Claude configuration.
+
 ## Results
 
 In a user study with 9 researchers who each made a teaser for their own paper, PaperMotion was compared with a general-purpose assistant (ChatGPT or Claude):

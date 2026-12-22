@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" role="img" aria-label="Editorial video example">
+  <rect width="440" height="248" fill="#f8f2e9"/><rect x="18" y="18" width="404" height="212" rx="12" fill="#fffaf4" stroke="#ead9cc"/>
+  <text x="38" y="45" font-family="Georgia,serif" font-size="10" font-weight="700" letter-spacing="2" fill="#8e4639">RESEARCH NOTES / 01</text><path d="M38 55h364" stroke="#8e4639" stroke-width="2"/>
+  <text x="38" y="91" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#342827">A new way to see</text><text x="38" y="119" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#342827">the evidence.</text>
+  <text x="38" y="144" font-family="Arial,sans-serif" font-size="10" fill="#695850">One finding, placed in context.</text>
+  <rect x="244" y="74" width="148" height="116" rx="4" fill="#f3e3d8"/><rect x="258" y="91" width="20" height="73" fill="#c68066"/><rect x="286" y="115" width="20" height="49" fill="#8e4639"/><rect x="314" y="103" width="20" height="61" fill="#c68066"/><rect x="342" y="83" width="20" height="81" fill="#8e4639"/>
+  <path d="M258 167h105" stroke="#8e4639" stroke-width="1"/><rect x="38" y="207" width="364" height="2" fill="#ead9cc"/><rect x="38" y="207" width="174" height="2" fill="#8e4639"/>
+</svg>

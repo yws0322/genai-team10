@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'PaperMotion Inter Tight';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: block;
+  src: url('./fonts/InterTight.woff2') format('woff2');
+}
+
+/* The title turns white figures dark. Photographs are turned back, so they keep their colors. */
+.pm-still image {
+  filter: invert(1) hue-rotate(180deg);
+}

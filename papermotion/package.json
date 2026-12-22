@@ -1,0 +1,1 @@
+{"name":"papermotion","private":true,"workspaces":["frontend","animation"],"devDependencies":{"playwright":"1.61.1"},"scripts":{"frontend":"npm run dev -w frontend","render":"node animation/render.mjs"}}

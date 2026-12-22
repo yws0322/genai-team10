@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 248" role="img" aria-label="Dark Technical video example">
+  <rect width="440" height="248" fill="#11192a"/><rect x="18" y="18" width="404" height="212" rx="14" fill="#1a273d" stroke="#3a4e71"/>
+  <text x="38" y="49" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#7ad5ce">SYSTEM / METHOD</text><text x="38" y="83" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff">From signal to insight</text>
+  <path d="M41 160H401M65 119v82M151 119v82M238 119v82M325 119v82" stroke="#3a4e71" stroke-width="1"/>
+  <path d="M48 174C83 173 79 143 112 146S159 183 191 162 226 126 260 141 297 168 326 137 368 124 397 126" fill="none" stroke="#7ad5ce" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="112" cy="146" r="6" fill="#11192a" stroke="#7ad5ce" stroke-width="3"/><circle cx="260" cy="141" r="6" fill="#11192a" stroke="#7ad5ce" stroke-width="3"/><circle cx="326" cy="137" r="6" fill="#11192a" stroke="#7ad5ce" stroke-width="3"/>
+  <rect x="38" y="209" width="364" height="3" rx="2" fill="#3a4e71"/><rect x="38" y="209" width="192" height="3" rx="2" fill="#7ad5ce"/>
+</svg>
