@@ -8,6 +8,10 @@
 
 [▶️ System demo](assets/demo/papermotion-system-demo.mp4) · [🎞️ PaperMotion teaser](assets/results/papermotion-teaser.mp4) · [📼 Baseline teaser (Claude)](assets/results/baseline-claude-teaser.mp4)
 
+<a href="assets/results/papermotion-teaser.mp4"><img src="assets/results/teaser.gif" width="85%" alt="PaperMotion teaser (4x speed preview, click for the full video)"></a>
+
+<sub>Teaser exported by PaperMotion, 4× speed preview. Click for the full video.</sub>
+
 </div>
 
 ---
