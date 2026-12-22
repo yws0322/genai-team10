@@ -39,11 +39,11 @@ PaperMotion turns a research paper into a short animated teaser video. Instead o
 
 The same paper, about 60 seconds each. Left: a teaser made by prompting Claude directly. Right: a teaser exported by PaperMotion.
 
-| Paper | Claude baseline | PaperMotion |
-|---|---|---|
-| Learning reusable actions from demonstrations via sparse coding | [▶️ Video](assets/results/sparse-coding/claude-baseline.mp4) | [▶️ Video](assets/results/sparse-coding/papermotion.mp4) |
-| Adjoint Guidance Flow (AGF) | [▶️ Video](assets/results/agf/claude-baseline.mp4) | [▶️ Video](assets/results/agf/papermotion.mp4) |
-| LEGO-OPD | [▶️ Video](assets/results/lego-opd/claude-baseline.mp4) | [▶️ Video](assets/results/lego-opd/papermotion.mp4) |
+| Paper | Made | Claude baseline | PaperMotion |
+|---|---|---|---|
+| Learning reusable actions from demonstrations via sparse coding | Qualitative comparison | [▶️ Video](assets/results/sparse-coding/claude-baseline.mp4) | [▶️ Video](assets/results/sparse-coding/papermotion.mp4) |
+| Adjoint Guidance Flow (AGF) | During the user study | [▶️ Video](assets/results/agf/claude-baseline.mp4) | [▶️ Video](assets/results/agf/papermotion.mp4) |
+| LEGO-OPD | During the user study | [▶️ Video](assets/results/lego-opd/claude-baseline.mp4) | [▶️ Video](assets/results/lego-opd/papermotion.mp4) |
 
 ## Results
 
