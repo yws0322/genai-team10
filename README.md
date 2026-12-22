@@ -6,9 +6,9 @@
 
 **Team 10 B.M.S.** · Yoojin Oh · Yeonwoo Seo · Taehoon Lee · Shayan Baghayi-Nejad · KAIST
 
-[▶️ System demo](assets/demo/papermotion-system-demo.mp4) · [🎞️ PaperMotion teaser](assets/results/papermotion-teaser.mp4) · [📼 Baseline teaser (Claude)](assets/results/baseline-claude-teaser.mp4)
+[▶️ System demo](assets/demo/papermotion-system-demo.mp4) · [🎞️ Claude vs. PaperMotion examples](#examples-claude-vs-papermotion)
 
-<a href="assets/results/papermotion-teaser.mp4"><img src="assets/results/teaser.gif" width="85%" alt="PaperMotion teaser (4x speed preview, click for the full video)"></a>
+<a href="assets/results/sparse-coding/papermotion.mp4"><img src="assets/results/teaser.gif" width="85%" alt="PaperMotion teaser (4x speed preview, click for the full video)"></a>
 
 <sub>Teaser exported by PaperMotion, 4× speed preview. Click for the full video.</sub>
 
@@ -34,6 +34,16 @@ PaperMotion turns a research paper into a short animated teaser video. Instead o
 3. **Plan & Generate:** each contribution becomes its own clip, which can be edited or regenerated on its own.
 4. **Review:** watch the full teaser next to each clip and its supporting quotation.
 5. **Export:** render the final MP4 with optional narration, captions and a LinkedIn post.
+
+## Examples: Claude vs. PaperMotion
+
+The same paper, about 60 seconds each. Left: a teaser made by prompting Claude directly. Right: a teaser exported by PaperMotion.
+
+| Paper | Claude baseline | PaperMotion |
+|---|---|---|
+| Learning reusable actions from demonstrations via sparse coding | [▶️ Video](assets/results/sparse-coding/claude-baseline.mp4) | [▶️ Video](assets/results/sparse-coding/papermotion.mp4) |
+| Adjoint Guidance Flow (AGF) | [▶️ Video](assets/results/agf/claude-baseline.mp4) | [▶️ Video](assets/results/agf/papermotion.mp4) |
+| LEGO-OPD | [▶️ Video](assets/results/lego-opd/claude-baseline.mp4) | [▶️ Video](assets/results/lego-opd/papermotion.mp4) |
 
 ## Results
 
