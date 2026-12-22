@@ -1,0 +1,10 @@
+.env*
+.tools/
+.venv/
+node_modules/
+storage/
+__pycache__/
+*.pyc
+.next*
+*.tsbuildinfo
+!/.env.example
